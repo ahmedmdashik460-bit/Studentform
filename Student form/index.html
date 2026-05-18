@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Student Registration Form</h2>
+
+        <div class="form-group">
+            <div class="label-text">Roll no. :</div>
+            <input type="text">
+        </div>
+
+        <div class="form-group">
+            <div class="label-text">Student name :</div>
+            <div class="name-container">
+                <input type="text" class="name-input" placeholder="First Name">
+                <span class="separator">-</span>
+                <input type="text" class="name-input" placeholder="Last Name">
+            </div>
+        </div>
+
+        <div class="form-group">
+            <div class="label-text">Father's name :</div>
+            <input type="text">
+        </div>
+
+        <div class="form-group">
+            <div class="label-text">Date of birth :</div>
+            <div class="dob-container">
+                <input type="text" class="dob-day" placeholder="Day">
+                <span class="separator">-</span>
+                <input type="text" class="dob-month" placeholder="Month">
+                <span class="separator">-</span>
+                <input type="text" class="dob-year" placeholder="Year">
+                <span class="dob-format">(DD-MM-YYYY)</span>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <div class="label-text">Mobile no. :</div>
+            <div class="mobile-container">
+                <input type="text" class="country-code" value="+91">
+                <span class="separator">-</span>
+                <input type="text" class="phone-num">
+            </div>
+        </div>
+
+        <div class="form-group">
+            <div class="label-text">Email id :</div>
+            <input type="text">
+        </div>
+
+        <div class="form-group">
+            <div class="label-text">Password :</div>
+            <input type="password">
+        </div>
+
+        <div class="form-group">
+            <div class="label-text">Gender :</div>
+            <div class="radio-group">
+                <label><input type="radio" name="gender"> Male</label>
+                <label><input type="radio" name="gender"> Female</label>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <div class="label-text">Department :</div>
+            <div class="checkbox-group">
+                <label><input type="checkbox"> CSE</label>
+                <label><input type="checkbox"> IT</label>
+                <label><input type="checkbox"> ECE</label>
+                <label><input type="checkbox"> Civil</label>
+                <label><input type="checkbox"> Mech</label>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <div class="label-text">Course :</div>
+            <select>
+                <option>------------------ Select Current Course's ------------------</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <div class="label-text">Student photo :</div>
+            <div class="file-input-container">
+                <input type="file" id="photo-upload" style="display:none;">
+                <button type="button" onclick="document.getElementById('photo-upload').click()">Choose File</button>
+                <span style="margin-left: 5px; font-size: 13px; color: #000000;">No file chosen</span>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <div class="label-text">City :</div>
+            <input type="text">
+        </div>
+
+        <div class="form-group" style="align-items: flex-start;">
+            <div class="label-text" style="margin-top: 5px;">Address :</div>
+            <textarea></textarea>
+        </div>
+
+        <div class="btn-container">
+            <button type="submit">Register</button>
+        </div>
+    </div>
+
+</body>
+</html>
